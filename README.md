@@ -1,14 +1,14 @@
-# 📝 Lista de Tarefas
+#  Lista de Tarefas
 
 Aplicação web simples para gerenciamento de tarefas.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 - Adicionar tarefas
 - Marcar como concluída ✔️
 - Remover tarefas ❌
 - Salvamento automático no navegador 💾
 
-## 💻 Tecnologias
+##  Tecnologias
 - HTML
 - CSS
 - JavaScript
@@ -16,7 +16,7 @@ Aplicação web simples para gerenciamento de tarefas.
 ## 📌 Objetivo
 Projeto desenvolvido para prática de JavaScript e construção de portfólio.
 
-## ▶️ Como usar
+## Como usar
 1. Abra o arquivo index.html
 2. Digite uma tarefa
 3. Clique em adicionar

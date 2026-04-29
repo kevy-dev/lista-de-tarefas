@@ -1,5 +1,4 @@
-## Lista de Tarefas
-
+##  Lista de Tarefas
 Aplicação web simples para gerenciamento de tarefas.
 
 ##  Funcionalidades
